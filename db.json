@@ -1,0 +1,279 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic Black T-Shirt",
+      "price": 1200,
+      "category": "Men",
+      "brand": "FashionHub",
+      "rating": 4.5,
+      "stock": 20,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5XxrXOF61Uy23eFdTdGfH28j6LKr3VngvgQ&s",
+      "description": "Comfortable cotton t-shirt for everyday wear."
+    },
+    {
+      "id": 2,
+      "name": "Blue Denim Jacket",
+      "price": 3500,
+      "category": "Men",
+      "brand": "FashionHub",
+      "rating": 4.7,
+      "stock": 15,
+      "image": "https://elvdenim.com/cdn/shop/files/classic-denim-jacket-denim-mid-blue-745985.jpg?v=1722884675&width=1024",
+      "description": "Stylish denim jacket suitable for all seasons."
+    },
+    {
+      "id": 3,
+      "name": "Floral Summer Dress",
+      "price": 2800,
+      "category": "Women",
+      "brand": "FashionHub",
+      "rating": 4.8,
+      "stock": 12,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLY77aSBafbDQQvsrpQIZSyiNf4R2GkfyOJg&s",
+      "description": "Elegant floral dress perfect for summer outings."
+    },
+    {
+      "id": 4,
+      "name": "Women's Handbag",
+      "price": 2200,
+      "category": "Accessories",
+      "brand": "FashionHub",
+      "rating": 4.4,
+      "stock": 18,
+      "image": "https://static-01.daraz.com.np/p/69b943b6bbe3ab5c3932fa39ddd5ebfb.jpg",
+      "description": "Fashionable handbag with spacious compartments."
+    },
+    {
+      "id": 5,
+      "name": "Running Shoes",
+      "price": 4200,
+      "category": "Footwear",
+      "brand": "FashionHub",
+      "rating": 4.6,
+      "stock": 10,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBj2JaNkVnzEs__Ko-4sXjUOGLkfDQ0fCQ6w&s",
+      "description": "Lightweight running shoes for maximum comfort."
+    },
+    {
+      "id": 6,
+      "name": "Casual Hoodie",
+      "price": 2500,
+      "category": "Men",
+      "brand": "FashionHub",
+      "rating": 4.3,
+      "stock": 22,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYrLoC7zVanK1r6K-d9knYmkBku7oT2xK7ow&s",
+      "description": "Warm and comfortable hoodie for casual wear."
+    },
+    {
+      "id": 7,
+      "name": "Women's Sunglasses",
+      "price": 1500,
+      "category": "Accessories",
+      "brand": "FashionHub",
+      "rating": 4.2,
+      "stock": 25,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Ct8gVkO_ml2AOBM-CEv0qxJhfvyMFB3mIg&s",
+      "description": "Trendy sunglasses with UV protection."
+    },
+    {
+      "id": 8,
+      "name": "Leather Boots",
+      "price": 5000,
+      "category": "Footwear",
+      "brand": "FashionHub",
+      "rating": 4.9,
+      "stock": 8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUsFWbEOxRxBr_Idjabx8u-UZMWtbpeO9rnw&s",
+      "description": "Premium leather boots with durable design."
+    },
+    {
+  "id": 9,
+  "name": "Women's Casual Blazer",
+  "price": 3800,
+  "category": "Women",
+  "brand": "FashionHub",
+  "rating": 4.7,
+  "stock": 14,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs-T88YWzPOBneOwD1aYVCpPU2WXfnjy9bDA&s",
+  "description": "Elegant casual blazer suitable for office and daily wear."
+},
+{
+  "id": 10,
+  "name": "Women's High-Waist Jeans",
+  "price": 2600,
+  "category": "Women",
+  "brand": "FashionHub",
+  "rating": 4.6,
+  "stock": 18,
+  "image": "https://img.drz.lazcdn.com/static/np/p/c019c8b353172a9727cae0fddbb20730.png_720x720q80.png",
+  "description": "Comfortable high-waist jeans with a modern fit."
+},
+{
+  "id": 11,
+  "name": "Women's Leather Handbag",
+  "price": 3200,
+  "category": "Accessories",
+  "brand": "FashionHub",
+  "rating": 4.8,
+  "stock": 12,
+  "image": "https://cdn.thewirecutter.com/wp-content/media/2025/12/BEST-WOMENS-HANDBAGS-UNDER-500-SUB-80.jpg?width=2048&quality=60&crop=2048:2048&auto=webp",
+  "description": "Premium leather handbag suitable for casual and formal occasions."
+},
+{
+  "id": 12,
+  "name": "Women's White Sneakers",
+  "price": 2900,
+  "category": "Footwear",
+  "brand": "FashionHub",
+  "rating": 4.7,
+  "stock": 20,
+  "image": "https://www.jomercer.com.au/cdn/shop/products/Social_HildaWhite2_1.jpg?v=1748403554",
+  "description": "Comfortable white sneakers perfect for everyday wear."
+},
+{
+  "id": 13,
+  "name": "Men's Formal Shirt",
+  "price": 2200,
+  "category": "Men",
+  "brand": "FashionHub",
+  "rating": 4.5,
+  "stock": 25,
+  "image": "https://janeobritishapparel.com/wp-content/uploads/2024/10/0H2A1274.jpg",
+  "description": "Elegant formal shirt designed for office and business meetings."
+},
+{
+  "id": 14,
+  "name": "Men's Running Shoes",
+  "price": 4500,
+  "category": "Footwear",
+  "brand": "FashionHub",
+  "rating": 4.9,
+  "stock": 15,
+  "image": "https://cdn.sanity.io/images/qa41whrn/prod/f6f32cc137a043d290e41594c58cafcad71f612b-4167x5417.jpg",
+  "description": "Lightweight running shoes with superior comfort and support."
+},
+{
+  "id": 15,
+  "name": "Men's Winter Hoodie",
+  "price": 2800,
+  "category": "Men",
+  "brand": "FashionHub",
+  "rating": 4.8,
+  "stock": 18,
+  "image": "https://img.drz.lazcdn.com/static/np/p/f07a7c23576b35a14124aeb5cfb396f6.jpg_720x720q80.jpg",
+  "description": "Warm and stylish hoodie suitable for both men and women."
+},
+{
+  "id": 16,
+  "name": "Women's Summer Kurti",
+  "price": 1800,
+  "category": "Women",
+  "brand": "FashionHub",
+  "rating": 4.5,
+  "stock": 22,
+  "image": "https://i.pinimg.com/736x/7f/8d/c8/7f8dc801183edcc486f12d808afafb57.jpg",
+  "description": "Comfortable and stylish summer kurti for everyday wear."
+},
+{
+  "id": 17,
+  "name": "Men's Slim Fit Jeans",
+  "price": 2700,
+  "category": "Men",
+  "brand": "FashionHub",
+  "rating": 4.6,
+  "stock": 18,
+  "image": "https://m.media-amazon.com/images/I/71cuisQogyL._AC_UY1100_.jpg",
+  "description": "Modern slim fit jeans made with premium denim fabric."
+},
+{
+  "id": 18,
+  "name": "Women's Winter Coat",
+  "price": 5500,
+  "category": "Women",
+  "brand": "FashionHub",
+  "rating": 4.8,
+  "stock": 10,
+  "image": "https://www.missmosa.in/cdn/shop/files/DD3E22C1-A8E7-4416-9869-D7FC9090BBDF_5457410e-6600-474e-a065-52878721bcea.jpg?v=1763363398&width=500",
+  "description": "Warm and elegant winter coat for cold seasons."
+},
+{
+  "id": 19,
+  "name": "Men's Casual Sneakers",
+  "price": 3400,
+  "category": "Footwear",
+  "brand": "FashionHub",
+  "rating": 4.7,
+  "stock": 16,
+  "image": "https://assets.myntassets.com/assets/images/2025/JUNE/30/2yQIRRRr_9239bb5a900147dfbe1316006f26ce7e.jpg",
+  "description": "Stylish sneakers suitable for casual outings."
+},
+{
+  "id": 20,
+  "name": "Women's Silk Scarf",
+  "price": 1200,
+  "category": "Accessories",
+  "brand": "FashionHub",
+  "rating": 4.4,
+  "stock": 30,
+  "image": "https://m.media-amazon.com/images/I/81RYl3u2xLL._AC_UY1000_.jpg",
+  "description": "Soft silk scarf designed to complement any outfit."
+},
+{
+  "id": 21,
+  "name": "Men's Leather Belt",
+  "price": 1500,
+  "category": "Accessories",
+  "brand": "FashionHub",
+  "rating": 4.3,
+  "stock": 25,
+  "image": "https://img.drz.lazcdn.com/static/np/p/588c3af5652fecc85df10d04875a6220.jpg_720x720q80.jpg",
+  "description": "Premium quality leather belt for formal and casual use."
+},
+{
+  "id": 22,
+  "name": "Women's High Heels",
+  "price": 3900,
+  "category": "Footwear",
+  "brand": "FashionHub",
+  "rating": 4.6,
+  "stock": 12,
+  "image": "https://img.joomcdn.net/d1f5081bedfa790d16c1c21f02a219708e6cd94b_original.jpeg",
+  "description": "Elegant high heels perfect for parties and formal events."
+},
+{
+  "id": 23,
+  "name": "Sports Cap",
+  "price": 900,
+  "category": "Accessories",
+  "brand": "FashionHub",
+  "rating": 4.2,
+  "stock": 40,
+  "image": "https://np-live-21.slatic.net/kf/S7bc4ad1b37fc49ee913b0311f72420d1D.jpg",
+  "description": "Lightweight sports cap suitable for outdoor activities."
+},
+{
+  "id": 24,
+  "name": "Men's Hoodie Jacket",
+  "price": 3200,
+  "category": "Men",
+  "brand": "FashionHub",
+  "rating": 4.7,
+  "stock": 14,
+  "image": "https://nobero.com/cdn/shop/files/Maroon_b5cc37f4-175c-4a87-a1a8-44826687e34d.jpg?v=1771836637",
+  "description": "Comfortable hoodie jacket for winter and casual wear."
+},
+{
+  "id": 25,
+  "name": "Women's Designer Handbag",
+  "price": 4500,
+  "category": "Accessories",
+  "brand": "FashionHub",
+  "rating": 4.9,
+  "stock": 8,
+  "image": "https://ottodisanpietro.com/cdn/shop/articles/Women_s_Designer_Bags_5.jpg?v=1718196665&width=2048",
+  "description": "Luxury designer handbag with modern styling."
+}
+ ]
+}
